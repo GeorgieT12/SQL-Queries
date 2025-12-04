@@ -1,1 +1,1 @@
-# SQL-Queries
+This was a large dataset that I downloaded from kaggle involving healthcare data and did some data cleaning in excel to make it look better and then I went on to deepseek (AI) to generate me some beginner/intermediate SQL questions to answer. I also had the AI create me a table so that I could query the .CSV file into postgres. 
